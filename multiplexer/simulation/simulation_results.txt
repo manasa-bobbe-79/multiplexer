@@ -1,0 +1,63 @@
+================================================
+4:1 MULTIPLEXER SIMULATION RESULTS
+================================================
+
+Test 1:
+Inputs:
+I0 = 0
+I1 = 1
+I2 = 0
+I3 = 1
+
+Select = 00
+Expected Y = 0
+Actual Y   = 0
+Result     = PASS
+
+Select = 01
+Expected Y = 1
+Actual Y   = 1
+Result     = PASS
+
+Select = 10
+Expected Y = 0
+Actual Y   = 0
+Result     = PASS
+
+Select = 11
+Expected Y = 1
+Actual Y   = 1
+Result     = PASS
+
+
+Test 2:
+Inputs:
+I0 = 1
+I1 = 0
+I2 = 1
+I3 = 0
+
+Select = 00
+Expected Y = 1
+Actual Y   = 1
+Result     = PASS
+
+Select = 01
+Expected Y = 0
+Actual Y   = 0
+Result     = PASS
+
+Select = 10
+Expected Y = 1
+Actual Y   = 1
+Result     = PASS
+
+Select = 11
+Expected Y = 0
+Actual Y   = 0
+Result     = PASS
+
+
+================================================
+FINAL RESULT: ALL TEST CASES PASSED
+================================================
